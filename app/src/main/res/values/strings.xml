@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">FinTrack</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_transactions">Ledger</string>
+    <string name="nav_planning">Planning</string>
+    <string name="nav_analytics">Insights</string>
+    <string name="action_add_transaction">Add Entry</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="action_profile">Profile &amp; Accounts</string>
+    <string name="cd_app_hero">FinTrack wealth analytics illustration</string>
+    <string name="cd_empty_ledger">Empty ledger illustration</string>
+</resources>
